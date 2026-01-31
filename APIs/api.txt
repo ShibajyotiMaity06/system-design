@@ -1,0 +1,16 @@
+4 types of APIS
+1. REST   uses JSON(javascript object notation)
+2. SOAP   uses XML
+3. gRPC   uses Protocol Buffers
+4. GraphQL uses JSON
+
+
+GraphQL have only a single end point but has mutations and variables which tell what we want exactly from backend 
+REST have multiple end points and has GET, POST, PUT, DELETE, PATCH
+SOAP is a protocol which is used to exchange data between two applications ( bekar purana hogaya)
+gRPC is a protocol which is used to exchange data between two applications ( modern )
+            -> in grpc we have file named as .proto to establish the structure of the data between individual services , uses microservices architecture
+
+
+Websockets it is connection between client and server which is open and it is used for real time communication without the frontend requesting
+the backend sends data thorugh this connection until it is open , like chats notiications type of apps which is Real time 
